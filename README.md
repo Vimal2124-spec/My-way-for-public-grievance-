@@ -1,2 +1,11 @@
-# My-way-for-public-grievance-
-people's grievance collector ,and take it to the higher officials
+# CivicVoice Station
+
+A platform for reporting and tracking civic issues in your community.
+
+## Running locally
+
+```bash
+npm install
+npm run dev
+```
+
