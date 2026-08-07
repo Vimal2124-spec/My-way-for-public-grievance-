@@ -23,7 +23,7 @@ CivicVoice Station empowers citizens to report local civic issues such as pothol
 * **Package Manager:** npm
 * **Language:** JavaScript
 
-> *(Update this section if you're using additional technologies such as Node.js, Express, Firebase, MongoDB, Tailwind CSS, etc.)*
+
 
 ---
 
@@ -44,8 +44,6 @@ CivicVoice-Station/
 ## 🚀 Getting Started
 
 ### Prerequisites
-
-Make sure you have the following installed:
 
 * Node.js (v18 or later recommended)
 * npm
@@ -133,8 +131,8 @@ This project is licensed under the MIT License.
 
 **Your Name**
 
-* GitHub: https://github.com/your-username
-* LinkedIn: https://linkedin.com/in/your-profile
+* GitHub: https://github.com/Vimal2124-spec
+* LinkedIn:
 
 ---
 
